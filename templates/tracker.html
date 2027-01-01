@@ -14,7 +14,7 @@
         <li>
             {{expense["category"]}} - {{expense["amount"]}} — {{expense["date"]}}
             <form method="post" action="/delete">
-                <input type="hidden" name="index" value="{{loop.index0}}">
+                <input type="hidden" name="expense_id" value="{{ expense['id'] }}">
                 <button>Delete</button>
             </form>
         </li>
