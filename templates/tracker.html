@@ -12,7 +12,7 @@
     <ul>
     {% for expense in items %}
         <li>
-            {{expense["category"]}} - {{expense["amount"]}} — {{expense["date"]}}
+            {{ expense["category"] }} - {{ expense["amount"] }} — {{ expense["created_at"].strftime("%d.%m.%Y %H:%M") }}
             <form method="post" action="/delete">
                 <input type="hidden" name="expense_id" value="{{ expense['id'] }}">
                 <button>Delete</button>
